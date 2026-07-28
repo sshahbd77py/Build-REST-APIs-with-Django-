@@ -32,6 +32,7 @@ class StreamPlatformSerializer(serializers.ModelSerializer):
 #     if len(value) < 2:
 #         raise serializers.ValidationError("Name is too short!")
 
+
 # class MovieSerializer(serializers.Serializer):
 #     id = serializers.IntegerField(read_only=True)
 #     name = serializers.CharField(validators=[name_length])
@@ -47,6 +48,12 @@ class StreamPlatformSerializer(serializers.ModelSerializer):
 #         instance.active = validated_data.get('active', instance.active)
 #         instance.save()
 #         return instance
+
+# This is for implementing custom field instead of editing or creating model >>>>
+# len_name = serializers.SerializerMethodField()
+# def get_len_name(self, object):
+#    return len(object.name)     
+#         
 
 #     def validate(self, data):
 #         if data['name'] == data['description']:
