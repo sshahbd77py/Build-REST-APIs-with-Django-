@@ -111,7 +111,7 @@ class StreamPlatformVS(viewsets.ModelViewSet):
     permission_classes = [IsAdminOrReadOnly]
     throttle_classes = [AnonRateThrottle]
 
-
+# implementing ..... Viweset and Router .....this is for streamplatform 
 # class StreamPlatformVS(viewsets.ViewSet):
 
 #     def list(self, request):
