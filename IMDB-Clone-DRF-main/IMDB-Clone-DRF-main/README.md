@@ -1,4 +1,4 @@
-# IMDB API Clone With DRF
+# IMDB API Clone With DRF This is the base app
 
 <h3>📝 Reference Reading Links (Arranged According To Lectures)</h3>
 <br>
